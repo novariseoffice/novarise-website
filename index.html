@@ -89,5 +89,14 @@
     ];
     document.getElementById('portfolioGrid').innerHTML=revisedPortfolio.map(p=>`<article class="project"><div class="projectvisual">${p.label}</div><div class="projectbody"><span class="tag">${p.cat}</span><h3>${p.title}</h3><p>${p.desc}</p><p style="margin-top:12px;font-size:11px;color:var(--coral)">SELF-INITIATED SAMPLE PROJECT</p></div></article>`).join('');
   </script>
+<script>
+  document.querySelectorAll('.card h3').forEach(function (heading) {
+    if (heading.textContent.trim() === 'Flexible small projects') {
+      const card = heading.closest('.card');
+      const paragraph = card && card.querySelector('p');
+      if (paragraph) paragraph.textContent = 'Start with one webpage, one product description, one PDF page, or one small batch of marketing copy.';
+    }
+  });
+</script>
 </body>
 </html>
